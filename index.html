@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abidjan Privé | Chauffeur & Expériences Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: white;
+}
+
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1603565816030-6b389eeb23cb') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #f59e0b;
+    padding: 15px 30px;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.pack-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.pack {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.pack h3 {
+    margin-bottom: 15px;
+}
+
+.pack ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.pack ul li {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+@media(max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>Découvrez Abidjan Autrement</h1>
+        <p>Chauffeur privé • Expériences exclusives • Séjour organisé de A à Z</p>
+        <a href="#reservation" class="btn">Planifier mon séjour</a>
+    </div>
+</header>
+
+<section>
+    <h2 class="section-title">Comment ça marche ?</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Vous choisissez vos dates. Nous organisons votre planning.
+        Chauffeur privé à disposition toute la semaine.
+        Vous profitez. Nous gérons le reste.
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">Nos Packs</h2>
+    <div class="pack-container">
+
+        <div class="pack">
+            <h3>Pack Essentiel</h3>
+            <p class="price">À partir de 450€</p>
+            <ul>
+                <li>✔ Accueil aéroport</li>
+                <li>✔ Chauffeur privé quotidien</li>
+                <li>✔ Planning personnalisé</li>
+                <li>✔ Assistance 7j/7</li>
+            </ul>
+        </div>
+
+        <div class="pack">
+            <h3>Pack Premium</h3>
+            <p class="price">À partir de 850€</p>
+            <ul>
+                <li>✔ Chauffeur privé</li>
+                <li>✔ Week-end Assinie inclus</li>
+                <li>✔ Activités planifiées</li>
+                <li>✔ Réservations Nightlife VIP</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Expériences</h2>
+    <p style="text-align:center;">
+        🌊 Assinie • 🌳 Banco • 🦁 Zoo • 🌃 Nightlife • 🛥 Jet ski • 🎥 Shooting souvenir
+    </p>
+</section>
+
+<section id="reservation">
+    <h2 class="section-title">Réservation</h2>
+    <form>
+        <input type="text" placeholder="Nom complet" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="WhatsApp" required>
+        <input type="date" required>
+        <select required>
+            <option value="">Choisir un pack</option>
+            <option>Pack Essentiel</option>
+            <option>Pack Premium</option>
+        </select>
+        <textarea placeholder="Nombre de personnes et demandes spécifiques"></textarea>
+        <button class="btn" type="submit">Envoyer la demande</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Abidjan Privé – Chauffeur & Expériences Premium
+</footer>
+
+</body>
+</html>
